@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light;
+
+  --color-bg: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #ebecf0;
+  --color-border: #d9dce1;
+  --color-text: #172b4d;
+  --color-text-muted: #5e6c84;
+  --color-accent: #0052cc;
+  --color-accent-contrast: #ffffff;
+  --color-danger: #de350b;
+  --shadow-card: 0 1px 2px rgba(9, 30, 66, 0.15), 0 0 0 1px rgba(9, 30, 66, 0.04);
+  --shadow-elevated: 0 8px 24px rgba(9, 30, 66, 0.25);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #14161c;
+  --color-surface: #1f2229;
+  --color-surface-alt: #262a33;
+  --color-border: #363b47;
+  --color-text: #e7e9ee;
+  --color-text-muted: #9aa2b1;
+  --color-accent: #4c9aff;
+  --color-accent-contrast: #0b1220;
+  --color-danger: #ff6b5e;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.icon-btn:hover {
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+}
+
+.btn {
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.btn:hover {
+  background: var(--color-surface-alt);
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  border-color: var(--color-accent);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-danger {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+  background: transparent;
+}
+
+.btn-danger:hover {
+  background: var(--color-danger);
+  color: #fff;
+}
